@@ -1,6 +1,6 @@
 # Terraform Playground
 
-An educational Terraform project demonstrating Infrastructure as Code (IaC) fundamentals with Azure resources. This project is designed for .NET architects and developers who are new to Terraform.
+An educational Terraform project demonstrating Infrastructure as Code (IaC) fundamentals with Azure resources.
 
 ## 📋 Overview
 
