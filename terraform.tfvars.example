@@ -1,0 +1,35 @@
+# Terraform Playground - Example Variable Values
+# Copy this file to terraform.tfvars and customize the values
+# terraform.tfvars is in .gitignore and will not be committed to version control
+
+# Resource Group Configuration
+resource_group_name = "rg-terraform-playground"
+location            = "West Europe"
+
+# Storage Account Configuration
+# IMPORTANT: Storage account names must be globally unique across all Azure
+# Change this to something unique (lowercase, 3-24 characters, alphanumeric only)
+storage_account_name      = "stterraformplayground001"
+storage_account_tier      = "Standard"
+storage_replication_type  = "LRS"
+
+# App Service Plan Configuration
+app_service_plan_name = "asp-terraform-playground"
+app_service_plan_sku  = "B1"  # Basic tier - change to F1 for free tier
+app_service_os_type   = "Linux"
+
+# App Service (Web App) Configuration
+# IMPORTANT: App Service names must be globally unique across all Azure
+# Change this to something unique (lowercase, 2-60 characters, alphanumeric and hyphens)
+app_service_name = "app-terraform-playground-001"
+dotnet_version   = "8.0"
+environment      = "dev"
+
+# Tags
+tags = {
+  Project     = "Terraform-Playground"
+  Environment = "Development"
+  ManagedBy   = "Terraform"
+  Purpose     = "Educational"
+  Owner       = "Your-Name"
+}
